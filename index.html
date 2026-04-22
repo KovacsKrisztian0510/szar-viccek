@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Szar viccek gyűjteménye</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #eee;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #ffcc00;
+        }
+
+        .vicc {
+            background-color: #222;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 10px;
+            max-width: 500px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #ffcc00;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ffaa00;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>💩 Szar viccek gyűjteménye</h1>
+    <p>Kattints a gombra egy új, borzalmas viccért!</p>
+
+    <button onclick="ujVicc()">Új vicc</button>
+
+    <div class="vicc" id="vicc">
+        Itt lesz a vicc...
+    </div>
+
+    <script>
+        const viccek = [
+            "Miért nem tud a számítógép úszni? Mert elmerül a bitekben.",
+            "Mit mond a fal a másik falnak? Találkozunk a sarokban.",
+            "Miért rossz a matek könyv? Mert tele van problémákkal.",
+            "Miért nem eszik a programozó almát? Mert már van byte-ja.",
+            "Miért nincs a csigának barátja? Mert túl lassú a válasz.",
+            "Mit csinál a hal a számítógép előtt? Net-hal.",
+            "Miért ül a gép a sarokban? Mert túl sok a bug."
+        ];
+
+        function ujVicc() {
+            const random = Math.floor(Math.random() * viccek.length);
+            document.getElementById("vicc").innerText = viccek[random];
+        }
+    </script>
+
+</body>
+</html>
